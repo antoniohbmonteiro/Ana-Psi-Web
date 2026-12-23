@@ -18,7 +18,7 @@ export default function PrivacyPage() {
       <h1>Privacidade</h1>
 
       <p>
-        Este site é de Ana Paula Boaventura de Moura, psicóloga, CRP 04/84622. Aqui não há cadastro
+        Este site é de Ana Paula Boaventura, psicóloga, CRP 04/84622. Aqui não há cadastro
         nem formulário, e você pode ler tudo sem se identificar.
       </p>
 

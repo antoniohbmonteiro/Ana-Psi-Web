@@ -26,8 +26,7 @@ const jsonLd = {
     {
       '@type': 'Person',
       '@id': `${siteUrl}#person`,
-      name: 'Ana Paula Boaventura de Moura',
-      alternateName: 'Ana Paula Boaventura',
+      name: 'Ana Paula Boaventura',
       jobTitle: 'Psicóloga',
       description: siteDescription,
       url: siteUrl,

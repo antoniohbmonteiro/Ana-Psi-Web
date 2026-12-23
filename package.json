@@ -19,6 +19,8 @@
     "deploy:public": "npm run deploy:hosting --workspace @ana-psi/public",
     "content:women": "npm run content:women --workspace @ana-psi/public",
     "content:women:apply": "npm run content:women:apply --workspace @ana-psi/public",
+    "content:review": "npm run content:review --workspace @ana-psi/public",
+    "content:review:apply": "npm run content:review:apply --workspace @ana-psi/public",
     "emulators:admin": "npm run emulators --workspace @ana-psi/admin",
     "seed:admin": "npm run seed --workspace @ana-psi/admin",
     "test:security:admin": "npm run test:security --workspace @ana-psi/admin",

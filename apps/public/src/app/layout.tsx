@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: siteTitle,
-    template: '%s | Ana Psicologia',
+    template: `%s | ${siteName}`,
   },
   description: siteDescription,
   icons: {
@@ -104,7 +104,7 @@ export const metadata: Metadata = {
     url: '/',
     images: [
       {
-        url: '/opengraph-image.png',
+        url: '/opengraph-image.jpg',
         width: 1200,
         height: 630,
         alt: 'Ana Paula Boaventura | Psicóloga Online',
@@ -115,7 +115,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: siteTitle,
     description: siteDescription,
-    images: ['/opengraph-image.png'],
+    images: ['/opengraph-image.jpg'],
   },
   robots: {
     index: true,

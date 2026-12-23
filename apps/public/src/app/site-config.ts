@@ -5,4 +5,4 @@ export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? fallbackSiteUrl).rep
   ''
 );
 
-export const siteName = 'Ana Psicologia';
+export const siteName = 'Ana Paula Boaventura Psicologia';

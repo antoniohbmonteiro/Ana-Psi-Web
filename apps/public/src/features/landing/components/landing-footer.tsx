@@ -1,6 +1,6 @@
 import { Instagram, Link2, Mail, MapPin } from 'lucide-react';
 import type { LandingContent } from '@/features/landing/types/content';
-import { buildWhatsappLink } from '@/features/landing/utils/build-whatsapp-link';
+import { CrisisNote } from './crisis-note';
 import styles from './landing-page.module.css';
 
 type LandingFooterProps = {
@@ -8,6 +8,7 @@ type LandingFooterProps = {
   contact: LandingContent['contact'];
   footer: LandingContent['footer'];
   professional: LandingContent['professional'];
+  whatsappHref: string;
   onWhatsappClick: () => void;
 };
 
@@ -16,10 +17,9 @@ export function LandingFooter({
   contact,
   footer,
   professional,
+  whatsappHref,
   onWhatsappClick,
 }: LandingFooterProps) {
-  const whatsappHref = buildWhatsappLink(contact.whatsapp, contact.whatsappMessage);
-
   return (
     <>
       <footer className={styles.footer} aria-label="Rodapé">
@@ -33,6 +33,7 @@ export function LandingFooter({
               </div>
 
               <p className={styles.footerText}>{footer.description}</p>
+              <CrisisNote className={styles.footerCrisis} />
             </div>
 
             <nav className={styles.footerColumn} aria-label="Links rápidos">
@@ -45,6 +46,9 @@ export function LandingFooter({
               </a>
               <a href="#faq" className={styles.footerLink}>
                 FAQ
+              </a>
+              <a href="/privacidade/" className={styles.footerLink}>
+                Privacidade
               </a>
             </nav>
 

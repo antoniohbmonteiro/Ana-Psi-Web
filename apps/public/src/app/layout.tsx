@@ -9,9 +9,9 @@ const inter = Inter({
   display: 'swap',
 });
 
-const siteTitle = 'Ana Paula Boaventura | Psicóloga para Adultos Online';
+const siteTitle = 'Psicóloga online para mulheres | Ana Paula Boaventura';
 const siteDescription =
-  'Atendimento psicológico online para adultos com escuta qualificada, acolhimento e condução ética.';
+  'Psicoterapia online para mulheres adultas, por vídeo, em todo o Brasil. Atendimento particular com a psicóloga Ana Paula Boaventura, CRP 04/84622.';
 
 const contact = {
   email: 'anapaulaboaventura.psi@gmail.com',
@@ -56,17 +56,9 @@ const jsonLd = {
         '@type': 'Country',
         name: 'Brasil',
       },
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Rua dos Odontologos, 95',
-        addressLocality: 'Belo Horizonte',
-        addressRegion: 'MG',
-        postalCode: '30840200',
-        addressCountry: 'BR',
-      },
       serviceType: [
         'Psicoterapia online',
-        'Atendimento psicológico para adultos',
+        'Atendimento psicológico para mulheres',
       ],
       founder: {
         '@id': `${siteUrl}#person`,
@@ -93,8 +85,9 @@ export const metadata: Metadata = {
   keywords: [
     'psicóloga online',
     'psicoterapia online',
-    'psicóloga para adultos',
-    'atendimento psicológico para adultos',
+    'psicóloga para mulheres',
+    'terapia para mulheres',
+    'atendimento psicológico online',
     'acolhimento psicológico',
     'Ana Paula Boaventura',
   ],

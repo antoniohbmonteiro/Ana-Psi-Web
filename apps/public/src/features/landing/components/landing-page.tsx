@@ -1,8 +1,9 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import { trackWhatsappClick } from '@/features/landing/analytics/track-whatsapp-click';
 import type { LandingContent } from '@/features/landing/types/content';
+import { AD_WHATSAPP_MESSAGE, isAdVisit } from '@/features/landing/utils/ad-visit';
 import { buildWhatsappLink } from '@/features/landing/utils/build-whatsapp-link';
 import { LandingAbout } from './landing-about';
 import { LandingApproach } from './landing-approach';
@@ -20,11 +21,22 @@ type LandingPageProps = {
   content: LandingContent;
 };
 
+const subscribeToNothing = () => () => {};
+
 export function LandingPage({ content }: LandingPageProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-  const whatsappHref = buildWhatsappLink(content.contact.whatsapp, content.contact.whatsappMessage);
+  const cameFromAd = useSyncExternalStore(
+    subscribeToNothing,
+    () => isAdVisit(window.location.search),
+    () => false
+  );
+
+  const whatsappHref = buildWhatsappLink(
+    content.contact.whatsapp,
+    cameFromAd ? AD_WHATSAPP_MESSAGE : content.contact.whatsappMessage
+  );
 
   return (
     <div className={styles.page}>
@@ -70,6 +82,8 @@ export function LandingPage({ content }: LandingPageProps) {
           onWhatsappClick={() => trackWhatsappClick({ location: 'hero' })}
         />
 
+        <LandingSpecialties specialties={content.specialties} />
+
         <LandingAbout
           about={content.about}
           professionalDisplayName={content.professional.displayName}
@@ -78,8 +92,6 @@ export function LandingPage({ content }: LandingPageProps) {
         />
 
         <LandingApproach approach={content.approach} />
-
-        <LandingSpecialties specialties={content.specialties} />
 
         <LandingProcess process={content.process} />
 
@@ -105,6 +117,7 @@ export function LandingPage({ content }: LandingPageProps) {
         contact={content.contact}
         footer={content.footer}
         professional={content.professional}
+        whatsappHref={whatsappHref}
         onWhatsappClick={() => trackWhatsappClick({ location: 'floating_button' })}
       />
     </div>

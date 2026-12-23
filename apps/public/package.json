@@ -4,6 +4,8 @@
   "scripts": {
     "dev": "next dev",
     "sync:snapshot": "node ./scripts/sync-site-public-content.mjs",
+    "content:women": "node ./scripts/update-content-women.mjs",
+    "content:women:apply": "node ./scripts/update-content-women.mjs --apply",
     "build": "npm run sync:snapshot && next build",
     "start": "next start",
     "lint": "eslint",

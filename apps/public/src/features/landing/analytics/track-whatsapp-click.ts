@@ -7,7 +7,17 @@ type TrackWhatsappClickParams = {
   label?: string;
 };
 
+// Um registro por visita: cliques repetidos da mesma pessoa inflavam as
+// conversões do Google Ads e ensinavam a campanha a buscar o público errado.
+let hasTrackedClick = false;
+
 export function trackWhatsappClick({ location, label }: TrackWhatsappClickParams) {
+  if (hasTrackedClick) {
+    return;
+  }
+
+  hasTrackedClick = true;
+
   void getAnalyticsInstance()
     .then(async (analytics) => {
       if (!analytics) {

@@ -119,6 +119,21 @@
   display: block;
 }
 
+.crisisNote {
+  margin-top: 20px;
+  max-width: 520px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.crisisNote a {
+  color: #7e22ce;
+  font-weight: 600;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
 .heroVisual {
   position: absolute;
   top: 0;

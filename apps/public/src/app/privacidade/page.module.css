@@ -1,0 +1,40 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+  color: #334155;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.page h1 {
+  margin-top: 28px;
+  font-size: 36px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.page h2 {
+  margin-top: 36px;
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.page p {
+  margin-top: 14px;
+}
+
+.page a {
+  color: #7e22ce;
+  text-decoration: underline;
+}
+
+.page .updated {
+  margin-top: 36px;
+  font-size: 14px;
+  color: #64748b;
+}

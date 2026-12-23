@@ -691,6 +691,21 @@
   text-decoration: none;
 }
 
+.footerCrisis {
+  margin-top: 16px;
+  max-width: 360px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #c5c1d4;
+}
+
+.footerCrisis a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
 .footerLink {
   margin-top: 12px;
   font-size: 14px;

@@ -1,6 +1,7 @@
 import { Fragment } from 'react';
 import { Check } from 'lucide-react';
 import type { LandingContent } from '@/features/landing/types/content';
+import { CrisisNote } from './crisis-note';
 import pageStyles from './landing-page.module.css';
 import styles from './landing-hero.module.css';
 
@@ -108,6 +109,8 @@ export function LandingHero({
               />
               {hero.ctaLabel}
             </a>
+
+            <CrisisNote className={styles.crisisNote} />
           </div>
 
           <div className={styles.heroVisual}>
